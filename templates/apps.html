@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagebox">
+  <h2 class="jump">Apps</h2>
+  <div class="grid">
+    {% for l in links %}<a class="card" href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+  </div>
+</section>
+{% endblock %}

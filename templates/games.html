@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagebox">
+  <h2 class="jump">Games</h2>
+  <div class="panel snake">
+    <div class="snakehead"><b>Snake</b><span>Score: <i id="score">0</i></span></div>
+    <canvas id="snake" width="360" height="360"></canvas>
+    <p class="hint">Arrow keys or WASD</p>
+  </div>
+  <h3>Game sites</h3>
+  <div class="grid">
+    {% for l in links %}<a class="card" href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+  </div>
+  <p class="hint">Heavy game sites may not load through a proxy.</p>
+</section>
+{% endblock %}

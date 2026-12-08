@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block main %}
+<div id="bwrap">
+  <form id="bar">
+    <button type="button" id="back" aria-label="Back">&larr;</button>
+    <button type="button" id="fwd" aria-label="Forward">&rarr;</button>
+    <button type="button" id="reload" aria-label="Reload">&#8635;</button>
+    <input id="addr" placeholder="Search or enter a web address" autocomplete="off">
+    <button type="submit" class="go">Go</button>
+  </form>
+  <div id="empty"><h2 class="jump">Evade</h2><p>Type an address or a search above.</p></div>
+  <iframe id="view" style="display:none" title="Page"></iframe>
+</div>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="center">
+  <h1 class="title jump">Evade</h1>
+  <form id="homeSearch" class="search">
+    <input id="q" placeholder="Search or enter a web address" autocomplete="off" autofocus>
+    <button type="submit" aria-label="Go">&rarr;</button>
+  </form>
+  <div class="chips">
+    {% for l in links %}<a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}
+  </div>
+</section>
+{% endblock %}

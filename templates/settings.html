@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="pagebox">
+  <h2 class="jump">Settings</h2>
+  <div class="panel">
+    <label for="engine">Search engine</label>
+    <select id="engine">
+      <option value="ddg">DuckDuckGo</option>
+      <option value="bing">Bing</option>
+      <option value="brave">Brave Search</option>
+    </select>
+    <label for="theme">Theme</label>
+    <select id="theme">
+      <option value="dark">Black</option>
+      <option value="light">White</option>
+    </select>
+    <p class="hint">Saved automatically in this browser.</p>
+  </div>
+</section>
+{% endblock %}
